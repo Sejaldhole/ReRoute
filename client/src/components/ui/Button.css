@@ -1,0 +1,104 @@
+.rr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.rr-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.rr-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.rr-btn--sm {
+  height: 34px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+.rr-btn--md {
+  height: 40px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.rr-btn--lg {
+  height: 46px;
+  padding: 0 22px;
+  font-size: 15px;
+  border-radius: var(--radius-md);
+}
+
+/* Variants */
+.rr-btn--primary {
+  background-color: var(--color-primary-700);
+  color: #ffffff;
+  box-shadow: var(--shadow-xs);
+}
+
+.rr-btn--primary:hover:not(:disabled) {
+  background-color: var(--color-primary-800);
+  box-shadow: var(--shadow-sm);
+}
+
+.rr-btn--secondary {
+  background-color: var(--color-primary-50);
+  color: var(--color-primary-800);
+  border-color: var(--color-primary-200);
+}
+
+.rr-btn--secondary:hover:not(:disabled) {
+  background-color: var(--color-primary-100);
+}
+
+.rr-btn--outline {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-xs);
+}
+
+.rr-btn--outline:hover:not(:disabled) {
+  background-color: var(--color-surface-muted);
+  border-color: var(--color-text-muted);
+}
+
+.rr-btn--ghost {
+  background-color: transparent;
+  color: var(--color-text-secondary);
+}
+
+.rr-btn--ghost:hover:not(:disabled) {
+  background-color: var(--color-bg-subtle);
+  color: var(--color-text);
+}
+
+.rr-btn--danger {
+  background-color: var(--color-danger-600);
+  color: #ffffff;
+}
+
+.rr-btn--danger:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+.rr-btn--full {
+  width: 100%;
+}
