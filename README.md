@@ -185,7 +185,7 @@ ReRoute/
 |   |-- package.json
 |
 |-- docs/
-|   |-- screenshots/
+|   |-- Screenshots/
 |
 |-- API.md
 |-- README.md
@@ -363,43 +363,43 @@ The backend test suite uses Jest and Supertest.
 
 ## Screenshots
 
-Add actual screenshots of the running application in the `docs/screenshots/` folder.
+Screenshots of the running application are in the `docs/Screenshots/` folder.
 
 ### 1. Landing Page
 
-![ReRoute Landing Page](./docs/screenshots/01-landing-page.png)
+![ReRoute Landing Page](./docs/Screenshots/01-landing-page.png)
 
 ### 2. Authentication
 
-![Authentication](./docs/screenshots/02-authentication.png)
+![Authentication](./docs/Screenshots/02-authentication.png)
 
 ### 3. User Dashboard (After Login)
 
-![User Dashboard](./docs/screenshots/03-user-dashboard.png)
+![User Dashboard](./docs/Screenshots/03-user-dashboard.png)
 
 ### 4. Seeker Dashboard
 
-![Seeker Dashboard](./docs/screenshots/04-seeker-dashboard1.png)
-![Seeker Dashboard](./docs/screenshots/04-seeker-dashboard2.png)
+![Seeker Dashboard](./docs/Screenshots/04-seeker-dashboard1.png)
+![Seeker Dashboard](./docs/Screenshots/04-seeker-dashboard2.png)
 
 
 ### 5. Browse Available Materials
 
-![Browse Materials](./docs/screenshots/05-browse-materials1.png)
-![Browse Materials](./docs/screenshots/05-browse-materials2.png)
-![Browse Materials](./docs/screenshots/05-browse-materials3.png)
+![Browse Materials](./docs/Screenshots/05-browse-materials1.png)
+![Browse Materials](./docs/Screenshots/05-browse-materials2.png)
+![Browse Materials](./docs/Screenshots/05-browse-materials3.png)
 
 ### 6. Material Details and Request Submission
 
-![Material Request](./docs/screenshots/06-material-request.png)
+![Material Request](./docs/Screenshots/06-material-request.png)
 
 ### 7. Provider Dashboard
 
-![Provider Dashboard](./docs/screenshots/07-provider-dashboard.png)
+![Provider Dashboard](./docs/Screenshots/07-provider-dashboard.png)
 
 ### 8. Request Management
 
-![Request Management](./docs/screenshots/08-request-management.png)
+![Request Management](./docs/Screenshots/08-request-management.png)
 
 ## AI-Assisted Development Experience
 
